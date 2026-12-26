@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Stitch Brand & Neutral Tokens */
+  --color-warm-off-white: #F8F7F4;
+  --color-forest-green: #24483D;
+  --color-muted-sage: #DCE6DF;
+  --color-charcoal: #252824;
+  --color-secondary-grey: #777A75;
+  --color-light-grey: #E5E5E0;
+
+  /* Status Tokens */
+  --color-success: #1E6B45;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #E4F3EA;
+  --color-on-success-container: #12452B;
+  --color-warning: #9A5B13;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FDF1E1;
+  --color-on-warning-container: #5C3508;
+  --color-error: #B3261E;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FDECEB;
+  --color-on-error-container: #6E140F;
+
+  /* Light Semantic Tokens */
+  --color-light-primary: #24483D;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-hover: #1B372E;
+  --color-light-secondary: #DCE6DF;
+  --color-light-on-secondary: #252824;
+  --color-light-background: #F8F7F4;
+  --color-light-on-background: #252824;
+  --color-light-surface: #FFFFFF;
+  --color-light-on-surface: #252824;
+  --color-light-surface-subtle: #F2F1EE;
+  --color-light-on-surface-muted: #5E615C;
+  --color-light-outline: #E5E5E0;
+  --color-light-outline-strong: #C7C6C4;
+
+  /* Typography */
+  --font-display: "DM Sans", sans-serif;
+  --font-headline: "DM Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Transition Tokens */
+  --transition-duration-state-change: 150ms;
+  --transition-duration-surface-enter: 200ms;
+}
+
+@layer base {
+  html {
+    background-color: #F8F7F4;
+    color: #252824;
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #F8F7F4;
+    color: #252824;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "DM Sans", sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #24483D;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.text-display-lg {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  font-weight: 700;
+}
+
+.text-headline-lg {
+  font-family: "DM Sans", sans-serif;
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+
+.text-headline-md {
+  font-family: "DM Sans", sans-serif;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: -0.15px;
+  font-weight: 700;
+}
+
+.text-headline-sm {
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 700;
+}
+
+.text-body-lg {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+}
+
+.text-body-sm {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 400;
+}
+
+.text-label-lg {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+}
+
+.text-label-md {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.25px;
+  font-weight: 600;
+}
+
+.text-label-sm {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: 0.3px;
+  font-weight: 500;
+}

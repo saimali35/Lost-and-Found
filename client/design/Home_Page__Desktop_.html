@@ -1,0 +1,494 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost &amp; Found — Bharati Vidyapeeth College of Engineering, Navi Mumbai</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="168f4129d90924d2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-off-white': '#F8F7F4',
+        'forest-green': '#24483D',
+        'muted-sage': '#DCE6DF',
+        'charcoal': '#252824',
+        'secondary-grey': '#777A75',
+        'light-grey': '#E5E5E0',
+        'success': '#1E6B45',
+        'on-success': '#FFFFFF',
+        'success-container': '#E4F3EA',
+        'on-success-container': '#12452B',
+        'warning': '#9A5B13',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF1E1',
+        'on-warning-container': '#5C3508',
+        'error': '#B3261E',
+        'on-error': '#FFFFFF',
+        'error-container': '#FDECEB',
+        'on-error-container': '#6E140F',
+        'light-primary': '#24483D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-hover': '#1B372E',
+        'light-secondary': '#DCE6DF',
+        'light-on-secondary': '#252824',
+        'light-background': '#F8F7F4',
+        'light-on-background': '#252824',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#252824',
+        'light-surface-subtle': '#F2F1EE',
+        'light-on-surface-muted': '#5E615C',
+        'light-outline': '#E5E5E0',
+        'light-outline-strong': '#C7C6C4',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+        '4xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"DM Sans"', 'sans-serif'],
+        'headline': ['"DM Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="bg-light-surface border-b border-light-outline sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-xl h-16 flex items-center justify-between gap-lg">
+      <a href="../home/HomePage.html" class="flex items-center gap-sm text-light-primary">
+        <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inventory_2</span>
+        </span>
+        <span class="font-headline text-headline-sm text-light-on-background" data-design-text-token="headline-sm">Lost &amp; Found</span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-xl">
+        <a href="../home/HomePage.html" class="font-body text-label-lg text-light-primary border-b-2 border-light-primary py-md" data-design-text-token="label-lg">Home</a>
+        <a href="../browse-items/BrowseItemsPage.html" class="font-body text-label-lg text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Browse Items</a>
+        <a href="../report-item/ReportItemPage.html" class="font-body text-label-lg text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Report Item</a>
+        <a href="../dashboard/DashboardPage.html" class="font-body text-label-lg text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Dashboard</a>
+      </nav>
+
+      <div class="flex items-center gap-sm">
+        <a href="../login/LoginPage.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center px-lg py-sm rounded text-light-on-surface hover:bg-light-surface-subtle transition-colors duration-state-change">
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Login</span>
+        </a>
+        <a href="../register/RegisterPage.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-lg py-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-hover transition-colors duration-state-change">
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Register</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="border-b border-light-outline bg-light-background py-4xl">
+      <div class="max-w-4xl mx-auto px-xl text-center flex flex-col items-center gap-xl">
+        <div class="flex flex-col gap-md">
+          <h1 class="font-headline text-display-lg text-light-on-background text-balance" data-design-text-token="display-lg">
+            Lost Something? Let&#39;s Find It.
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-muted max-w-2xl mx-auto text-pretty" data-design-text-token="body-lg">
+            A campus community platform for Bharati Vidyapeeth College of Engineering, Navi Mumbai, to report missing belongings, post found items, and reunite students with their essentials.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-md">
+          <a href="../report-item/ReportItemPage.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-xl py-md rounded bg-light-primary text-light-on-primary hover:bg-light-primary-hover transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">campaign</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Report Lost Item</span>
+          </a>
+          <a href="../report-item/ReportItemPage.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm px-xl py-md rounded bg-light-surface text-light-primary border border-light-primary hover:bg-light-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">volunteer_activism</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Report Found Item</span>
+          </a>
+        </div>
+
+        <!-- Search Bar -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" action="../browse-items/BrowseItemsPage.html" class="w-full max-w-2xl flex items-center bg-light-surface border border-light-outline-strong rounded-lg p-xs focus-within:border-light-primary focus-within:ring-1 focus-within:ring-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined pl-md text-light-on-surface-muted text-[20px]" aria-hidden="true">search</span>
+          <input type="search" aria-label="Search lost or found items" placeholder="Search by item name, building, or keyword (e.g., MacBook, Science Library)..." class="w-full border-0 bg-transparent px-md py-sm text-light-on-surface placeholder:text-light-on-surface-muted focus:ring-0 font-body text-body-md">
+          <button type="submit" aria-label="Submit search" class="px-xl py-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-hover font-body text-label-lg shrink-0 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Search</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-3xl border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-xl">
+        <div class="flex items-end justify-between mb-xl">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-background" data-design-text-token="headline-md">Browse by Category</h2>
+            <p class="font-body text-body-md text-light-on-surface-muted mt-xs" data-design-text-token="body-md">Filter active campus reports by item type.</p>
+          </div>
+          <a href="../browse-items/BrowseItemsPage.html" class="font-body text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">View all items</a>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-lg">
+          <a href="../browse-items/BrowseItemsPage.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline rounded-lg p-lg hover:border-light-primary transition-colors duration-state-change flex flex-col items-center text-center gap-md">
+            <div class="w-12 h-12 rounded bg-light-secondary text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">devices</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Electronics</h3>
+              <p class="font-body text-body-sm text-light-on-surface-muted tabular-nums mt-xs" data-design-text-token="body-sm">24 items</p>
+            </div>
+          </a>
+
+          <a href="../browse-items/BrowseItemsPage.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline rounded-lg p-lg hover:border-light-primary transition-colors duration-state-change flex flex-col items-center text-center gap-md">
+            <div class="w-12 h-12 rounded bg-light-secondary text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">badge</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Documents</h3>
+              <p class="font-body text-body-sm text-light-on-surface-muted tabular-nums mt-xs" data-design-text-token="body-sm">18 items</p>
+            </div>
+          </a>
+
+          <a href="../browse-items/BrowseItemsPage.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline rounded-lg p-lg hover:border-light-primary transition-colors duration-state-change flex flex-col items-center text-center gap-md">
+            <div class="w-12 h-12 rounded bg-light-secondary text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">watch</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Accessories</h3>
+              <p class="font-body text-body-sm text-light-on-surface-muted tabular-nums mt-xs" data-design-text-token="body-sm">31 items</p>
+            </div>
+          </a>
+
+          <a href="../browse-items/BrowseItemsPage.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline rounded-lg p-lg hover:border-light-primary transition-colors duration-state-change flex flex-col items-center text-center gap-md">
+            <div class="w-12 h-12 rounded bg-light-secondary text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu_book</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Books</h3>
+              <p class="font-body text-body-sm text-light-on-surface-muted tabular-nums mt-xs" data-design-text-token="body-sm">15 items</p>
+            </div>
+          </a>
+
+          <a href="../browse-items/BrowseItemsPage.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline rounded-lg p-lg hover:border-light-primary transition-colors duration-state-change flex flex-col items-center text-center gap-md">
+            <div class="w-12 h-12 rounded bg-light-secondary text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">checkroom</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Clothing</h3>
+              <p class="font-body text-body-sm text-light-on-surface-muted tabular-nums mt-xs" data-design-text-token="body-sm">12 items</p>
+            </div>
+          </a>
+
+          <a href="../browse-items/BrowseItemsPage.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline rounded-lg p-lg hover:border-light-primary transition-colors duration-state-change flex flex-col items-center text-center gap-md">
+            <div class="w-12 h-12 rounded bg-light-secondary text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">category</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Others</h3>
+              <p class="font-body text-body-sm text-light-on-surface-muted tabular-nums mt-xs" data-design-text-token="body-sm">9 items</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Reported Items -->
+    <section class="py-3xl border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-xl">
+        <div class="flex items-end justify-between mb-xl">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-background" data-design-text-token="headline-md">Recently Reported Items</h2>
+            <p class="font-body text-body-md text-light-on-surface-muted mt-xs" data-design-text-token="body-md">Latest belongings logged by students and campus staff.</p>
+          </div>
+          <a href="../browse-items/BrowseItemsPage.html" class="font-body text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">Browse all</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl items-stretch">
+          <!-- Card 1 -->
+          <a href="../item-details/ItemDetailsPage.html" class="block h-full">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline hover:border-light-primary rounded-lg overflow-hidden shadow-sm flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[16/10] bg-light-surface-subtle relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVc0XjDOM9lMGFtnTdBQtvIjEt4ehOncEqAw0DUrA6tGABlGCkgeIE39F8dm3iJtSn71aCU3Jy8HMbuNR1gB7huCDIX4aA5YzNBAsjSndTyqO0ijsBERnK9eSw6jfooL_5FNY-Vix8xLZjwDZAPhZtKE36F6SlzPvmTlLMwLRjfnmfpz-ZbzfOlSObBiDMoK-6_hzFYL_Lqhezg8BTx5wtVOSM5gfcUKncs2_G1rKtuQx3A-8" alt="Silver MacBook Pro 14-inch on library table" class="w-full h-full object-cover" data-stitch-original-src="f73b4bf034a5c4b3===../../images/item_macbook.jpg">
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" class="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-error-container text-on-error-container">
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Lost</span>
+                </span>
+              </div>
+              <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+                <div>
+                  <span class="font-body text-label-sm text-light-on-surface-muted" data-design-text-token="label-sm">Electronics</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface mt-xs" data-design-text-token="headline-sm">Silver MacBook Pro 14&#34;</h3>
+                </div>
+                <div class="flex flex-col gap-xs pt-sm border-t border-light-outline text-light-on-surface-muted">
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                    <span class="font-body text-body-sm" data-design-text-token="body-sm">Science Library, 2nd Floor</span>
+                  </div>
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+                    <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Dec 21, 2026</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </a>
+
+          <!-- Card 2 -->
+          <a href="../item-details/ItemDetailsPage.html" class="block h-full">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline hover:border-light-primary rounded-lg overflow-hidden shadow-sm flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[16/10] bg-light-surface-subtle relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNXv4NZY8ZJoLolCJ6jEk-G1stl-gwrYkfE6ByLHZq6-mXBSkT0ma7kUWmOqFjkyfGAsrOu4vr24Q_YFoRYMhGosgqOlfATKWqwina1K5OiVN53iKbqfvRyJOAVLrBp_M5JCX0_IV0Seu710zflg1oPVovMvf3tSbUUDbG4uze4xIdG8cqZUmcYdC3RqBmqx_y4G3t-XQN-k0gjgtE2e7Y6jtePwcQfefFWIsrZ9jXwfVrnA" alt="Olive green insulated water bottle on quad bench" class="w-full h-full object-cover" data-stitch-original-src="f45ff61a78beb0c1===../../images/item_bottle.jpg">
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-success-container text-on-success-container">
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Found</span>
+                </span>
+              </div>
+              <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+                <div>
+                  <span class="font-body text-label-sm text-light-on-surface-muted" data-design-text-token="label-sm">Accessories</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface mt-xs" data-design-text-token="headline-sm">Olive Insulated Water Bottle</h3>
+                </div>
+                <div class="flex flex-col gap-xs pt-sm border-t border-light-outline text-light-on-surface-muted">
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                    <span class="font-body text-body-sm" data-design-text-token="body-sm">North Quad Benches</span>
+                  </div>
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+                    <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Dec 21, 2026</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </a>
+
+          <!-- Card 3 -->
+          <a href="../item-details/ItemDetailsPage.html" class="block h-full">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline hover:border-light-primary rounded-lg overflow-hidden shadow-sm flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[16/10] bg-light-surface-subtle relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDX9ZoqgXYHM8G9Mv6Zu0FYhOxQfFRH17xz-4Lzf4fWjXluRJWn1LbCXg6VKbPohTnkeZppQ4lJesLudAvjqrtOdpN2Pt-nDD-3KCpDeGDFfJkfFURUa-PBCM78JEJGKjLJZhHcLIArUsXO_ipXL6HrEoKewfdQR3tOPd1t1xdZVB75paup4pNpSTlMfpS93FUTpfuusELcXvuVp-fyQn9Brn-3TmGmdi8DQMWedfGzKyj6Ew" alt="Forest green university lanyard with ID card sleeve" class="w-full h-full object-cover" data-stitch-original-src="4b19c579ad0898e9===../../images/item_lanyard.jpg">
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-success-container text-on-success-container">
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Found</span>
+                </span>
+              </div>
+              <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+                <div>
+                  <span class="font-body text-label-sm text-light-on-surface-muted" data-design-text-token="label-sm">Documents</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface mt-xs" data-design-text-token="headline-sm">Student ID &amp; Green Lanyard</h3>
+                </div>
+                <div class="flex flex-col gap-xs pt-sm border-t border-light-outline text-light-on-surface-muted">
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                    <span class="font-body text-body-sm" data-design-text-token="body-sm">Student Union, Ground Floor</span>
+                  </div>
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+                    <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Dec 20, 2026</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </a>
+
+          <!-- Card 4 -->
+          <a href="../item-details/ItemDetailsPage.html" class="block h-full">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline hover:border-light-primary rounded-lg overflow-hidden shadow-sm flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[16/10] bg-light-surface-subtle relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrADRk8YeX0illKtHilovInGB5N-PudbvVMOiiJZmcJ6fWXRgdE1NMatmXXE05BeHD9htdBfY23-VsNXoa6hLewScytYXu8VEWCFFsxcPiyGIjQIhK2JxsXC74fhsh55McG8Rapzv5sSw5_M1SvCNuVSgk5OXGA7dPNuoO8OW3rYdqTvD6bZmU_DvDjXyob37XF1_x6P2r5FADP6ccjJ--TrjSbAu8uyKPl7uFxvZ6RLEoQNtnc" alt="White wireless earbuds in charging case" class="w-full h-full object-cover" data-stitch-original-src="87b2ba1d8e1cef19===../../images/item_airpods.jpg">
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" class="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-error-container text-on-error-container">
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Lost</span>
+                </span>
+              </div>
+              <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+                <div>
+                  <span class="font-body text-label-sm text-light-on-surface-muted" data-design-text-token="label-sm">Electronics</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface mt-xs" data-design-text-token="headline-sm">AirPods Pro (2nd Gen)</h3>
+                </div>
+                <div class="flex flex-col gap-xs pt-sm border-t border-light-outline text-light-on-surface-muted">
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                    <span class="font-body text-body-sm" data-design-text-token="body-sm">Engineering Hall, Room 304</span>
+                  </div>
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+                    <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Dec 19, 2026</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </a>
+
+          <!-- Card 5 -->
+          <a href="../item-details/ItemDetailsPage.html" class="block h-full">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline hover:border-light-primary rounded-lg overflow-hidden shadow-sm flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[16/10] bg-light-surface-subtle relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCX6tdTo5fqK-3rwQn3oaMU3MwOpHz46OC7_AVwoLJ-_NUM3MIMp5QRXoNpAYLWwgpDZbXSGMyajG5iYLASj4Tcm28dBo6SeKOCcp108jJocY5hskuEYF_-kVJeNvP0qJAI99at4kSfHYXtyeclftv1Z-reFbcPpMMbfHbM3MGhHkuytc1NEiBfrkXNx_axM4ybHm8wnmqn-9oRcktEHtAdIudT2vgzLLe1m10qLDYoDui05dkz" alt="Hardcover linear algebra textbook on library desk" class="w-full h-full object-cover" data-stitch-original-src="18a9254432e8705c===../../images/item_textbook.jpg">
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-success-container text-on-success-container">
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Found</span>
+                </span>
+              </div>
+              <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+                <div>
+                  <span class="font-body text-label-sm text-light-on-surface-muted" data-design-text-token="label-sm">Books</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface mt-xs" data-design-text-token="headline-sm">Linear Algebra Hardcover</h3>
+                </div>
+                <div class="flex flex-col gap-xs pt-sm border-t border-light-outline text-light-on-surface-muted">
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                    <span class="font-body text-body-sm" data-design-text-token="body-sm">Mathematics Commons</span>
+                  </div>
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+                    <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Dec 18, 2026</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </a>
+
+          <!-- Card 6 -->
+          <a href="../item-details/ItemDetailsPage.html" class="block h-full">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline hover:border-light-primary rounded-lg overflow-hidden shadow-sm flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[16/10] bg-light-surface-subtle relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrApmfVXGwOBQYQE-9adge_QqvukuYn1j8qR9YeWSDZaO65baojQD9bZli7ydO9Fm57ur7OT1ukITwnbdpfCEzZCKnFC5PqhWGBKehWML4Iumcuew9s_3-UrofsxFKBcrinxAms7abPCRcGZTAk9OOmX1XoNoW444e3xsOYvm4ObZskSi-4ItqcpU0llAkOXuxTIi0azEkBdTQM3NOD_0MK_SaqgFuI12vLNd0pxjnk_P5pcuQ" alt="Charcoal canvas jacket on lecture hall chair" class="w-full h-full object-cover" data-stitch-original-src="57c396421b3510e9===../../images/item_jacket.jpg">
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" class="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-error-container text-on-error-container">
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Lost</span>
+                </span>
+              </div>
+              <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+                <div>
+                  <span class="font-body text-label-sm text-light-on-surface-muted" data-design-text-token="label-sm">Clothing</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface mt-xs" data-design-text-token="headline-sm">Charcoal Wool Overshirt</h3>
+                </div>
+                <div class="flex flex-col gap-xs pt-sm border-t border-light-outline text-light-on-surface-muted">
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                    <span class="font-body text-body-sm" data-design-text-token="body-sm">Humanities Auditorium</span>
+                  </div>
+                  <div class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+                    <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">Dec 17, 2026</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-3xl bg-light-surface">
+      <div class="max-w-7xl mx-auto px-xl">
+        <div class="max-w-2xl mb-2xl">
+          <h2 class="font-headline text-headline-md text-light-on-background" data-design-text-token="headline-md">How It Works</h2>
+          <p class="font-body text-body-md text-light-on-surface-muted mt-xs" data-design-text-token="body-md">Three straightforward steps to reunite campus belongings with their owners.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+          <div class="bg-light-background border border-light-outline rounded-lg p-xl flex flex-col gap-md">
+            <div class="w-10 h-10 rounded bg-light-secondary text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Report an Item</h3>
+            <p class="font-body text-body-md text-light-on-surface-muted text-pretty" data-design-text-token="body-md">Post a lost or found report in under two minutes with a photo, building location, and date.</p>
+          </div>
+
+          <div class="bg-light-background border border-light-outline rounded-lg p-xl flex flex-col gap-md">
+            <div class="w-10 h-10 rounded bg-light-secondary text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">forum</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Connect with the Owner</h3>
+            <p class="font-body text-body-md text-light-on-surface-muted text-pretty" data-design-text-token="body-md">Submit an ownership claim with verifying details so the finder or campus desk can confirm a match.</p>
+          </div>
+
+          <div class="bg-light-background border border-light-outline rounded-lg p-xl flex flex-col gap-md">
+            <div class="w-10 h-10 rounded bg-light-secondary text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Recover Your Belongings</h3>
+            <p class="font-body text-body-md text-light-on-surface-muted text-pretty" data-design-text-token="body-md">Arrange a safe pickup at the Student Union desk or a public campus spot with your university ID.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-surface border-t border-light-outline py-2xl">
+    <div class="max-w-7xl mx-auto px-xl grid grid-cols-1 md:grid-cols-4 gap-xl">
+      <div class="md:col-span-2 flex flex-col gap-sm">
+        <div class="flex items-center gap-sm">
+          <span class="w-7 h-7 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">inventory_2</span>
+          </span>
+          <span class="font-headline text-headline-sm text-light-on-background" data-design-text-token="headline-sm">Lost &amp; Found</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-muted max-w-md" data-design-text-token="body-sm">
+          Bharati Vidyapeeth College of Engineering, Navi Mumbai Campus Recovery Network.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-sm">
+        <h3 class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Platform</h3>
+        <a href="../browse-items/BrowseItemsPage.html" class="font-body text-body-sm text-light-on-surface-muted hover:text-light-primary" data-design-text-token="body-sm">Browse Items</a>
+        <a href="../report-item/ReportItemPage.html" class="font-body text-body-sm text-light-on-surface-muted hover:text-light-primary" data-design-text-token="body-sm">Report an Item</a>
+        <a href="../dashboard/DashboardPage.html" class="font-body text-body-sm text-light-on-surface-muted hover:text-light-primary" data-design-text-token="body-sm">Student Dashboard</a>
+      </div>
+
+      <div class="flex flex-col gap-sm">
+        <h3 class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Campus Desk</h3>
+        <p class="font-body text-body-sm text-light-on-surface-muted" data-design-text-token="body-sm">Contact your college administration for campus lost-and-found assistance.</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>
