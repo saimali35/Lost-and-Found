@@ -18,7 +18,9 @@ const app = express();
 const allowedOrigins = [
   "http://localhost:3000",
   "http://localhost:5173",
-  process.env.CLIENT_URL
+  process.env.CLIENT_URL,
+  "https://lost-and-found-6t5djhcm0-saideep123.vercel.app",
+  "https://lost-and-found-peach-pi.vercel.app"
 ].filter(Boolean);
 
 app.use(
