@@ -1,3 +1,4 @@
+
 import "dotenv/config";
 import dns from "node:dns";
 
@@ -15,30 +16,35 @@ const app = express();
 
 // CORS configuration
 const allowedOrigins = [
-  process.env.CLIENT_URL,
   "http://localhost:3000",
   "http://localhost:5173",
+  process.env.CLIENT_URL
 ].filter(Boolean);
 
 app.use(
   cors({
     origin: allowedOrigins,
+    credentials: true
   })
 );
 
 app.use(express.json());
 
+// API health check
 app.get("/", (req, res) => {
   res.send("Lost and Found API is running");
 });
 
+// API routes
 app.use("/api/auth", authRoutes);
 app.use("/api/items", itemRoutes);
 app.use("/api/claims", claimRoutes);
 
+// Error handling
 app.use(notFound);
 app.use(errorHandler);
 
+// Start server
 const startServer = async () => {
   try {
     await connectDB();
